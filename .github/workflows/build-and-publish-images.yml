@@ -2,7 +2,7 @@
 #   push to beta  -> ghcr.io/<owner>/myschlawgs-<image>:beta and :sha-<commit>
 #   tag v1.2.3    -> :1.2.3 and :1.2 (and :sha-<commit>)
 #   pull request  -> build only (nothing is pushed)
-name: Container images
+name: Build and publish container images
 
 on:
   push:
